@@ -2,8 +2,16 @@ import json
 import pickle
 from rank_bm25 import BM25Okapi
 
-def tokenize(text):
-    return text.lower().split()
+STOPWORDS = {
+    "a", "an", "the", "is", "of", "in", "on", "at", "to", "and", "or",
+    "with", "about", "for", "movie", "film",  # domain-specific stopwords too —
+    # "movie" and "film" appear in almost every query and many overviews,
+    # contributing noise the same way "a" does
+}
+
+def tokenize(text: str) -> list[str]:
+    tokens = text.lower().split()
+    return [t for t in tokens if t not in STOPWORDS]
 
 def build_doc_text(movie):
     parts = [
