@@ -3,3 +3,4 @@ __pycache__/
 .env
 *.pyc
 qdrant_storage/
+.DS_Store

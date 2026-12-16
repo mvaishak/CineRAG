@@ -1,0 +1,90 @@
+[
+  {
+    "query": "a mind-bending sci-fi movie about dreams",
+    "retrieved_titles": [
+      "Doctor Strange in the Multiverse of Madness",
+      "Soulm8te",
+      "Insidious",
+      "Inception",
+      "Above & Below"
+    ],
+    "answer": "The best fit for a mind-bending sci-fi movie about dreams is \"Inception.\" In this film, Cobb, a skilled thief, infiltrates the subconscious of his targets to commit corporate espionage, making it a unique exploration of dreams and the mind. The plot revolves around the complex concept of \"inception,\" where ideas are implanted into someone's subconscious, making it a perfect match for your request."
+  },
+  {
+    "query": "underdog sports story",
+    "retrieved_titles": [
+      "Rage of Stars",
+      "GOAT",
+      "The Wolf of Wall Street",
+      "Apex",
+      "Predator: Badlands"
+    ],
+    "answer": "The movie that fits the underdog sports story theme best is \"GOAT.\" It tells the story of a small goat with big dreams who gets a once-in-a-lifetime opportunity to join the pros in roarball, a high-intensity, co-ed, full-contact sport. This narrative captures the essence of an underdog pursuing greatness against the odds, making it a perfect match for your request."
+  },
+  {
+    "query": "a heist movie with a twist ending",
+    "retrieved_titles": [
+      "In the Grey",
+      "Up",
+      "Disclosure Day",
+      "Scary Movie",
+      "Mission: Impossible - The Final Reckoning"
+    ],
+    "answer": "The movie that fits your request for a heist movie with a twist ending is \"In the Grey.\" This action thriller involves a covert team of elite operatives tasked with retrieving a billion-dollar fortune stolen by a ruthless despot, leading to a deadly game of strategy and deception. The plot suggests unexpected turns, which could align with the twist ending you are looking for."
+  },
+  {
+    "query": "something like Interstellar but shorter",
+    "retrieved_titles": [
+      "Interstellar",
+      "Ice Age: Collision Course",
+      "Dune",
+      "WALL\u00b7E",
+      "Dune: Part Two"
+    ],
+    "answer": "A movie that is somewhat like *Interstellar* but shorter is *WALL\u00b7E*. Both films explore themes of adventure and the impact of humanity on the universe, but *WALL\u00b7E* does so in a more family-friendly, animated format. While *Interstellar* delves into deep space travel and human emotion, *WALL\u00b7E* presents a whimsical yet poignant narrative about a robot discovering purpose and hope amidst environmental collapse."
+  },
+  {
+    "query": "a horror movie set in a haunted house",
+    "retrieved_titles": [
+      "Insidious: Chapter 2",
+      "The Last House",
+      "Yellow Eyes",
+      "Ghost Stories",
+      "Insidious: Out of the Further"
+    ],
+    "answer": "The best fit for a horror movie set in a haunted house is **Insidious: Chapter 2**. This film follows the haunted Lambert family as they seek to uncover the mysterious childhood secret that connects them to the spirit world, making it a strong choice for a haunted house theme. Additionally, **Yellow Eyes** also features a couple inheriting a house with a mysterious relic that hosts a powerful demon, further emphasizing the haunted house aspect."
+  },
+  {
+    "query": "a biopic about a musician",
+    "retrieved_titles": [
+      "Coco",
+      "Michael",
+      "Whiplash",
+      "Up",
+      "Once Upon a Time in America"
+    ],
+    "answer": "The best fit for a biopic about a musician is **Michael**, which tells the story of Michael Jackson, highlighting his journey from the Jackson Five to becoming a visionary artist. This film explores both his extraordinary talent and the impact of his creative ambition, making it a compelling portrayal of his life beyond music."
+  },
+  {
+    "query": "an animated family movie",
+    "retrieved_titles": [
+      "Uncle Trouble +2",
+      "The Super Mario Galaxy Movie",
+      "Shrek",
+      "Swapped",
+      "Avatar: The Way of Water"
+    ],
+    "answer": "For an animated family movie, I recommend **Shrek** and **The Super Mario Galaxy Movie**. **Shrek** features a lovable ogre on an adventure to rescue a princess, blending comedy, fantasy, and family themes. **The Super Mario Galaxy Movie** follows Mario and Luigi as they embark on a cosmic adventure to save their family legacy, incorporating elements of comedy, adventure, and fantasy in a family-friendly format. Both films are perfect for audiences looking for entertaining animated experiences."
+  },
+  {
+    "query": "a courtroom drama",
+    "retrieved_titles": [
+      "12 Angry Men",
+      "The Debt Collector",
+      "The Drama",
+      "Who's That Girl",
+      "One Battle After Another"
+    ],
+    "answer": "The best fit for a courtroom drama is \"12 Angry Men.\" This film revolves around a jury deliberating the guilt or innocence of a young man accused of murder, exploring the jurors' biases and preconceptions throughout the decision-making process. Its intense focus on the dynamics within the jury room makes it a quintessential courtroom drama."
+  }
+]
